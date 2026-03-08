@@ -120,7 +120,7 @@ class Calculator:
                 elif self.operation == '%':
                     result = self.first_number % second_number
                 
-                # Округление до 10 знаков для избежания проблем с плавающей точкой
+                # Округление до 10 знаков для избежания проблем с плавающей точкой ?
                 if result.is_integer():
                     result = int(result)
                 else:
